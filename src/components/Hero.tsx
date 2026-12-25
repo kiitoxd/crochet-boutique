@@ -10,7 +10,7 @@ export function Hero() {
           <p className="eyebrow">a little crochet studio in egypt <span aria-hidden="true">✳</span></p>
           <h1><span>stitched in</span><span><em>moonlight.</em></span></h1>
           <p className="hero-description">a rose for your wall, a scarf for your neck, and whatever else the yarn turns into.</p>
-          <a className="button magnetic-button" href="#shop"><span className="button-label">browse the crochet <span aria-hidden="true">↗</span></span></a>
+          <a className="button button-light magnetic-button" href="#shop"><span className="button-label">browse the crochet <span aria-hidden="true">↗</span></span></a>
           <span className="hero-flower" aria-hidden="true">✳</span>
         </div>
         <div className="hero-image-wrap">

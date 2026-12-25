@@ -9,13 +9,11 @@ export function Dialog({ title, onClose, children, className = '' }: DialogProps
     dialog?.showModal()
     return () => { dialog?.close() }
   }, [])
-  return <dialog ref={ref} className={`dialog ${className}`} aria-label={title} onCancel={onClose} onKeyDown={(event) => {
-    if (event.key === 'Escape') {
-      event.preventDefault()
-      onClose()
-    }
+  return <dialog ref={ref} className={`dialog ${className}`} aria-label={title} onCancel={(event) => {
+    event.preventDefault()
+    onClose()
   }}>
-    <div className="dialog-heading"><p className="eyebrow">{title}</p><button className="close-button" onClick={onClose} aria-label="close preview">×</button></div>
+    <div className="dialog-heading"><p className="eyebrow">{title}</p><button className="close-button" onClick={onClose} aria-label="close dialog">×</button></div>
     {children}
   </dialog>
 }

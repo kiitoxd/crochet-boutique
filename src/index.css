@@ -3,16 +3,19 @@
 :root {
   --display-font: 'Averia Serif Libre', Georgia, serif;
   font-family: 'Atkinson Hyperlegible', system-ui, sans-serif;
-  color: #1c3659;
-  background: #f7f7ef;
+  color: var(--ink);
+  background: var(--cream);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --cream: #f7f7ef;
-  --ink: #1c3659;
-  --wine: #263f66;
+  --cream: #f5effb;
+  --ink: #302140;
+  --wine: #452957;
+  --night: #241634;
+  --starlight: #ddc6ff;
+  --night-copy: #efe3f8;
   --rose: #a4b9df;
-  --muted: #566a80;
+  --muted: #63536e;
 }
 
 * { box-sizing: border-box; }
@@ -22,8 +25,8 @@ button, a { font: inherit; }
 button { cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
-button:focus-visible, a:focus-visible { outline: 2px solid #5575a8; outline-offset: 4px; }
-::selection { background: #cbd9ee; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--focus-ring, #79518d); outline-offset: 4px; }
+::selection { background: #ddc6ff; color: var(--night); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
 }
