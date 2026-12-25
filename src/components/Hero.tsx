@@ -1,5 +1,6 @@
 import brandArtwork from '../assets/moonlight-crochet.png'
 import { CelestialDetails } from './CelestialDetails'
+import { StarAccent } from './StarAccent'
 
 export function Hero() {
   return (
@@ -7,11 +8,11 @@ export function Hero() {
       <CelestialDetails />
       <div className="hero-inner">
         <div className="hero-copy">
-          <p className="eyebrow">a little crochet studio in egypt <span aria-hidden="true">✳</span></p>
+          <p className="eyebrow">a little crochet studio in egypt <StarAccent /></p>
           <h1><span>stitched in</span><span><em>moonlight.</em></span></h1>
           <p className="hero-description">a rose for your wall, a scarf for your neck, and whatever else the yarn turns into.</p>
           <a className="button button-light magnetic-button" href="#shop"><span className="button-label">browse the crochet <span aria-hidden="true">↗</span></span></a>
-          <span className="hero-flower" aria-hidden="true">✳</span>
+          <StarAccent className="hero-flower" />
         </div>
         <div className="hero-image-wrap">
           <svg className="hero-thread" viewBox="0 0 600 220" fill="none" aria-hidden="true"><path d="M5 172C110 188 121 51 228 86s-27 142 30 85 155-153 337-99" pathLength="1" /></svg>

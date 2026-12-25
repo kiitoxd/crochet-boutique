@@ -4,6 +4,7 @@ import { Hero } from './components/Hero'
 import { Shop } from './components/Shop'
 import { Editorial, Footer } from './components/Editorial'
 import { YarnCursor } from './components/YarnCursor'
+import { StarAccent } from './components/StarAccent'
 import { brand } from './data/brand'
 import './App.css'
 
@@ -25,11 +26,11 @@ function App() {
   return (
     <>
       <a className="skip-link" href="#main">skip to content</a>
-      <div className="announcement">crocheted by hand in egypt <span aria-hidden="true">✳</span> <a href={brand.orderUrl}>order by instagram dm</a></div>
+      <div className="announcement">crocheted by hand in egypt <StarAccent /> <a href={brand.orderUrl}>order by instagram dm</a></div>
       <Header />
       <main id="main">
         <Hero />
-        <div className="values-strip"><span>✳ &nbsp; filet crochet</span><span>✳ &nbsp; tapestries</span><span>✳ &nbsp; cozy accessories</span><span>✳ &nbsp; handmade in egypt</span></div>
+        <div className="values-strip"><span><StarAccent /> filet crochet</span><span><StarAccent /> tapestries</span><span><StarAccent /> cozy accessories</span><span><StarAccent /> handmade in egypt</span></div>
         <Shop />
         <Editorial />
       </main>

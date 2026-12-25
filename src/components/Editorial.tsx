@@ -1,11 +1,12 @@
 import { brand } from '../data/brand'
 import { CelestialDetails } from './CelestialDetails'
+import { StarAccent } from './StarAccent'
 
 export function Editorial() {
   return <>
     <section className="custom-section" id="custom">
       <CelestialDetails />
-      <span className="custom-sparkle custom-sparkle-one" aria-hidden="true">✳</span>
+      <StarAccent className="custom-sparkle custom-sparkle-one" />
       <span className="custom-sparkle custom-sparkle-two" aria-hidden="true">✿</span>
       <p className="eyebrow">custom orders</p>
       <h2 className="section-title">what should go <em>on the hook?</em></h2>
@@ -30,6 +31,6 @@ export function Footer() {
       <div><h2>say hello</h2><a href={brand.orderUrl}>order or ask a question on instagram</a></div>
       <div><h2>follow the yarn</h2><a href={brand.instagramUrl}>instagram</a><a href={brand.tiktokUrl}>tiktok</a></div>
     </div>
-    <div className="footer-bottom"><span>© {brand.name}</span><span>last stitch <span aria-hidden="true">✳</span></span></div>
+    <div className="footer-bottom"><span>© {brand.name}</span><span>last stitch <StarAccent /></span></div>
   </footer>
 }
